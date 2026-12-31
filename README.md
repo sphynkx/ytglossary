@@ -108,6 +108,22 @@ forms, before the terms are looked for:
 `Евклида` -> `Эвклида`, `неевклидова` -> `неэвклидова`, `ЕВКЛИД` -> `ЭВКЛИД`. So in the topic files you write only the
 right spelling (`Эвклид`, `эвклидова геометрия`) and no `= Евклид...` lines. The file is not sorted and not a topic.
 
+## 5a. The leading topic and `a => b` lines in a topic file
+
+When one topic has at least twice as many hits in a video as every other topic in use, it is the **leading topic**:
+its entries win a conflict with the other topics, and its own replacement lines are applied. A replacement line stands in
+the topic file and is used only while this topic leads:
+
+```
+пасхе => пасхи            # this lecturer speaks about the island only, never about the holiday
+с кастилии => скастили    # a phrase is allowed (spaces and hyphens in the text do not matter)
+ангуры-ватт => ангкор-ватх
+```
+
+The left part is looked for from the beginning of a word, the letter case is kept. The replacement is made first, then
+the glossary goes on with the new word, so the right word should also be an ordinary term. The text after `#` is
+a note for people only: the service does not read it. Needs ytcms with the leading topic (`YTCMS_GLOSSARY_LEAD_RATIO`).
+
 ## 6. Work loop
 
 1. Press **Correct terms** in the editor (after your manual edits are saved, before the translations).
