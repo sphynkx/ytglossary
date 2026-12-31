@@ -1,2 +1,12 @@
 # a part of a word, in any letter case => its replacement; applied to the whole text before the glossary
 евклид => эвклид
+# sklyarov: words that Whisper breaks in a special way (the form of the word is kept by hand)
+диногуния => йонагуни
+динагуния => йонагуни
+диногунии => йонагуни
+киотой => киото
+весхими => ветхим
+астоксиома => саксайуамане
+дотеру => датиру
+керамид => пирамид
+ангуры => ангкор
