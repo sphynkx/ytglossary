@@ -120,6 +120,8 @@ the topic file and is used only while this topic leads:
 ангуры-ватт => ангкор-ватх
 ```
 
+A `$` at the end of the left part means the whole word (`кабреро$ => кабрера` does not touch "Кабрерой"); the right part is
+written as it should appear (`эль-тора$ => Эль-Торо`).
 The left part is looked for from the beginning of a word, the letter case is kept. The replacement is made first, then
 the glossary goes on with the new word, so the right word should also be an ordinary term. The text after `#` is
 a note for people only: the service does not read it. Needs ytcms with the leading topic (`YTCMS_GLOSSARY_LEAD_RATIO`).
