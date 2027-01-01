@@ -1,0 +1,3 @@
+# _history: general historical phrases (always active)
+Новый Свет
+Старый Свет
